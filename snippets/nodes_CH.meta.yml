@@ -17,3 +17,17 @@ proxies:
   port: 19999
   server: 79.127.184.104
   type: ss
+- client-fingerprint: firefox
+  name: 🇨🇭CH_1|4.2MB/s
+  network: xhttp
+  port: 29004
+  server: ch4.timingsupport.ir
+  servername: chtls.timingsupport.ir
+  tls: true
+  type: vless
+  udp: true
+  uuid: 9eb74f46-a4d2-4776-8298-35b6dbb218e4
+  xhttp-opts:
+    host: chtls.timingsupport.ir
+    mode: auto
+  xudp: true
