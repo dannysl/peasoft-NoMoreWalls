@@ -5,14 +5,9 @@ proxies:
   port: 7001
   server: 213.202.208.199
   type: ss
-- client-fingerprint: chrome
-  name: 🇩🇪DE_9|2.4MB/s
+- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
   server: sclass-c2.catcat321.com
-  servername: hk.catxstar.com
-  skip-cert-verify: false
   sni: hk.catxstar.com
-  tls: true
   type: trojan
-  udp: true
