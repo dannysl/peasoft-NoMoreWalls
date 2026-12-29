@@ -127,6 +127,20 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
+- name: SG_speednode_0129
+  port: 443
+  server: 185.250.38.135
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: SG_speednode_0137
+  port: 443
+  server: 154.26.139.7
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - name: SG_speednode_0125
   port: 443
   server: 185.250.38.137
@@ -151,13 +165,6 @@ proxies:
 - name: SG_speednode_0128
   port: 443
   server: 154.26.138.241
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0129
-  port: 443
-  server: 185.250.38.135
   skip-cert-verify: true
   tls: true
   type: http
@@ -207,13 +214,6 @@ proxies:
 - name: SG_speednode_0136
   port: 443
   server: 154.26.139.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: SG_speednode_0137
-  port: 443
-  server: 154.26.139.7
   skip-cert-verify: true
   tls: true
   type: http

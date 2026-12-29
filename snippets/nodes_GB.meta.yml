@@ -1,4 +1,20 @@
 proxies:
+- name: 🇬🇧253838 | ⚡️Telegram = t.me/S...
+  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
+  port: 8443
+  server: 205.237.109.162
+  skip-cert-verify: true
+  sni: hopp-netherland-new.dynuddns.net
+  tls: false
+  type: hysteria2
+- name: 🇬🇧253839 | ⚡️Telegram = t.me/S...
+  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
+  port: 8443
+  server: 205.237.109.163
+  skip-cert-verify: true
+  sni: hopp-netherland-new.dynuddns.net
+  tls: false
+  type: hysteria2
 - client-fingerprint: chrome
   name: '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
   network: ws
@@ -54,6 +70,13 @@ proxies:
   port: 19999
   server: 142.202.51.22
   type: ss
+- name: SE_speednode_0124
+  port: 8443
+  server: 77.221.136.60
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
 - alpn:
   - h2
   client-fingerprint: chrome

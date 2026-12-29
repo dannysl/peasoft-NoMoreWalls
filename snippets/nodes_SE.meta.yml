@@ -12,7 +12,8 @@ proxies:
   server: 138.199.55.243
   type: ss
 - client-fingerprint: chrome
-  name: 🇸🇪SE_1|3.7MB/s
+  encryption: none
+  name: 🇸🇪SE_2|1.1MB/s
   network: xhttp
   port: 443
   server: 52.84.150.167
@@ -26,10 +27,9 @@ proxies:
     mode: packet-up
     path: /api/sync/v3
   xudp: true
-- name: SE_speednode_0124
-  port: 8443
-  server: 77.221.136.60
+- name: 🇸🇪SE_5|2.0MB/s
+  port: 443
+  server: 149.50.216.65
   skip-cert-verify: true
   tls: true
   type: http
-  udp: true
